@@ -27,7 +27,7 @@ export default function AboutSection() {
             then decide what to build.
           </p>
           <p className="text-base md:text-lg text-text-muted leading-relaxed mt-4 max-w-2xl">
-            The first system I built removed ten back-office roles at a textile manufacturer and
+            The first system I built replaced five back-office roles at a textile manufacturer and
             has run its daily operations for more than ten months.
           </p>
           <Link

@@ -10,8 +10,6 @@ const siteLinks = [
   { label: 'Contact', href: '/contact' },
 ];
 
-const agencyLink = { label: 'Vanthrope', href: 'https://vanthrope.com' };
-
 const legalLinks = [
   { label: 'Privacy', href: '/privacy' },
   { label: 'Terms', href: '/terms' },
@@ -49,12 +47,6 @@ export default function Footer() {
                 {link.label}
               </Link>
             ))}
-            <a
-              href={agencyLink.href}
-              className="text-text-muted hover:text-text-primary transition-colors"
-            >
-              {agencyLink.label}
-            </a>
           </nav>
         </div>
 

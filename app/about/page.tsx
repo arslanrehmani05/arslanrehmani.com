@@ -50,15 +50,12 @@ export default function AboutPage() {
               <p>
                 At a textile manufacturer running 27 looms, I was asked to fix the spreadsheets.
                 The spreadsheets were not the problem, so I built the system that replaced them. It
-                took over the work of ten back-office roles and has run the mill’s daily
+                took over the work of five back-office roles and has run the mill’s daily
                 operations for more than ten months.
               </p>
               <p>
-                Since then I have built the operating platform for a multi-channel
+                Since then I have built the operating platform for a client’s multi-channel
                 ecommerce brand, and a set of products you can open and use yourself.
-              </p>
-              <p>
-                I also run <a href="https://vanthrope.com" className="underline underline-offset-4 hover:text-text-primary transition-colors">Vanthrope</a>, which builds these systems for other businesses. Its case studies and portfolio are kept separate from this site.
               </p>
               <p>
                 I work the same way every time. I find where manual work is costing the business,

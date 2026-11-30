@@ -53,7 +53,7 @@ export default function DisclaimerPage() {
             <h2 className="text-xl font-bold text-text-primary mb-3">1. Case Studies & Metrics</h2>
             {/* <!-- PLACEHOLDER: Insert Case Study Verifiability Disclaimer here --> */}
             <p>
-              Metrics detailed in case studies (e.g. 10 back-office roles removed, 40+ hours saved weekly, managing 27 looms) represent actual, verified production performance achieved for TextileMode ERP and client projects. Operational results for future engagements vary based on client workflow complexity and implementation scope.
+              Metrics detailed in case studies (e.g. 5 headcount reduction, 40+ hours saved weekly, managing 27 looms) represent actual, verified production performance achieved for TextileMode ERP and client projects. Operational results for future engagements vary based on client workflow complexity and implementation scope.
             </p>
           </section>
 
@@ -61,7 +61,7 @@ export default function DisclaimerPage() {
             <h2 className="text-xl font-bold text-text-primary mb-3">2. Client Engagement Context</h2>
             {/* <!-- PLACEHOLDER: Insert Client Framing & Relationship Disclaimer here --> */}
             <p>
-              Belhide Operational Stack is the software platform behind a multi-channel ecommerce brand. It is presented here as a case study of the system, not as a personal brand.
+              Belhide Operational Stack is a client engagement software stack built for an ecommerce brand client. Belhide is not owned or operated as Arslan Rehmani&apos;s personal brand.
             </p>
           </section>
 
