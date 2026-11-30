@@ -61,10 +61,10 @@ Nothing goes into `lib/content.ts` unless it can be shown on a call or opened at
 ## Content rules
 
 - TextileMode is always the first case study. Never reorder.
-- Belhide is a client, never Arslan's own business. Never "my brand" or "building in public".
+- Belhide is shown as a case study of the platform. Do not call it "my brand", do not state who owns it either way, and do not use "building in public".
 - Lead with the business problem and the outcome. Do not lead with technology.
 - No tool, framework or model names in headlines or hero copy. The channels a client sells through (for example Shopify, Amazon) may be named in body copy.
-- No mention of Vanthrope, ACCA, courses, certificates, age or location. See `CONTEXT.md`.
+- Vanthrope may be linked (footer, About) and nothing more. No mention of ACCA, courses, certificates, age or location. See `CONTEXT.md`.
 - First person singular. Never "we".
 - Every external link must resolve. Check before adding one.
 - One call to action across the site: "Start a conversation", leading to `/contact`. There is no booking link, so do not promise a call length.

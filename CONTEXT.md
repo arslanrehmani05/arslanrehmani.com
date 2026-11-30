@@ -19,7 +19,7 @@ Finance and business competence is shown through the problems chosen (month-end 
 
 ## Not on the site yet
 
-- **Vanthrope.** It will become the agency. It is not mentioned anywhere until Arslan says so.
+- **Vanthrope** is now live and linked (30 Nov 2026, Arslan's instruction): footer and About link to vanthrope.com. Its case studies and portfolio stay on vanthrope.com, separate from this site.
 - **ACCA, courses, certificates, the Proficient AI Engineer directory.** None are named on the site.
 - **Location.** Not stated.
 
@@ -30,7 +30,7 @@ Finance and business competence is shown through the problems chosen (month-end 
 1. **TextileMode** — textile manufacturer. Always first.
    - 27 looms run from one system
    - 5 modules, 11 management reports
-   - 5 back-office roles replaced (the figure in the signed engagement; this is the number to use)
+   - 10 back-office roles removed (7 admin, finance and other computer-based roles plus 3 clerks, per Arslan on 30 Nov 2026; earlier docs said 5, confirm against the signed engagement)
    - 40+ hours of manual work removed every week
    - Live for 10+ months on real financial data
 2. **Belhide** — a client's multi-channel ecommerce brand. Always a client, never Arslan's own business.
