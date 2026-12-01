@@ -30,6 +30,10 @@ export async function insertLead(email: string, source: string, extra?: LeadExtr
     if (error) throw error;
     return [row];
   } else {
+    if (process.env.NODE_ENV === 'production') {
+      // Never report success for a lead that was not stored.
+      throw new Error('Supabase is not configured, lead not saved');
+    }
     console.log(`[MOCK SUPABASE] Saved Lead: Email=${email}, Source=${source}`, extra ?? '');
     return [{ id: 'mock-uuid', ...row }];
   }
