@@ -18,8 +18,8 @@ export default function WorkPage() {
             <span className="eyebrow mb-4">Case studies</span>
             <h1 className="headline text-4xl sm:text-5xl">Systems running real businesses today.</h1>
             <p className="text-base md:text-lg text-text-muted leading-relaxed mt-6">
-              Each of these is in daily use on a client’s live data. The numbers are the client’s,
-              and I walk through the systems themselves on a call.
+              Each of these is in daily use on live business data. The numbers come from those
+              businesses, and I walk through the systems themselves on a call.
             </p>
           </div>
         </div>

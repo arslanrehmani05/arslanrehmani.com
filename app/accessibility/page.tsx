@@ -40,14 +40,6 @@ export default function AccessibilityPage() {
           {/* LEGAL PLACEHOLDER SECTION START — TO BE REPLACED WITH FINALIZED LEGAL COPY */}
           {/* ========================================================================= */}
 
-          <div className="p-6 bg-bg-secondary border border-border-gold/40 rounded-2xl">
-            <span className="text-xs font-bold text-accent-gold uppercase tracking-wider block mb-2">
-              Production Placeholder Notice
-            </span>
-            <p className="text-xs text-text-muted leading-relaxed">
-              This statement documents arslanrehmani.com&apos;s commitment to digital accessibility for all users, including individuals with disabilities.
-            </p>
-          </div>
 
           <section>
             <h2 className="text-xl font-bold text-text-primary mb-3">1. Accessibility Standards</h2>

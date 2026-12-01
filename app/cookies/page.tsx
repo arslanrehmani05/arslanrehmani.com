@@ -40,14 +40,6 @@ export default function CookiesPage() {
           {/* LEGAL PLACEHOLDER SECTION START — TO BE REPLACED WITH FINALIZED LEGAL COPY */}
           {/* ========================================================================= */}
 
-          <div className="p-6 bg-bg-secondary border border-border-gold/40 rounded-2xl">
-            <span className="text-xs font-bold text-accent-gold uppercase tracking-wider block mb-2">
-              Production Placeholder Notice
-            </span>
-            <p className="text-xs text-text-muted leading-relaxed">
-              This page outlines how cookies and web performance storage technologies are used on arslanrehmani.com.
-            </p>
-          </div>
 
           <section>
             <h2 className="text-xl font-bold text-text-primary mb-3">1. What Are Cookies?</h2>

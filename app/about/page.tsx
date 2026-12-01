@@ -50,11 +50,11 @@ export default function AboutPage() {
               <p>
                 At a textile manufacturer running 27 looms, I was asked to fix the spreadsheets.
                 The spreadsheets were not the problem, so I built the system that replaced them. It
-                took over the work of five back-office roles and has run the mill’s daily
-                operations for more than ten months.
+                took over the work of ten back-office roles and has run the mill’s daily
+                operations for more than a year.
               </p>
               <p>
-                Since then I have built the operating platform for a client’s multi-channel
+                Since then I have built the operating platform for a multi-channel
                 ecommerce brand, and a set of products you can open and use yourself.
               </p>
               <p>

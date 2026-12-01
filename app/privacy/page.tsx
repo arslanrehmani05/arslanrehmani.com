@@ -42,14 +42,6 @@ export default function PrivacyPage() {
           {/* LEGAL PLACEHOLDER SECTION START — TO BE REPLACED WITH FINALIZED LEGAL COPY */}
           {/* ========================================================================= */}
 
-          <div className="p-6 bg-bg-secondary border border-border-gold/40 rounded-2xl">
-            <span className="text-xs font-bold text-accent-gold uppercase tracking-wider block mb-2">
-              Production Placeholder Notice
-            </span>
-            <p className="text-xs text-text-muted leading-relaxed">
-              This document serves as the operational privacy notice outline for arslanrehmani.com. Finalized formal legal terms will be reviewed and updated by legal counsel.
-            </p>
-          </div>
 
           <section>
             <h2 className="text-xl font-bold text-text-primary mb-3">1. Information Collection</h2>
