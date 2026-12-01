@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import ContactForm from './contact-form';
+import Link from 'next/link';
 import { BUSINESS_EMAILS } from '@/lib/emails';
 
 export const metadata: Metadata = {
@@ -36,7 +37,9 @@ export default function ContactPage() {
             ))}
           </ol>
 
-          <p className="text-sm text-text-subtle mt-10">
+          <Link href="/book" className="btn-ghost mt-10">Book a call</Link>
+
+          <p className="text-sm text-text-subtle mt-6">
             Prefer email?{' '}
             <a
               href={`mailto:${contactEmail}`}

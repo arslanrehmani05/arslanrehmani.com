@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/studio', '/api/'],
+      disallow: ['/studio', '/api/', '/book/manage/'],
     },
     sitemap: 'https://arslanrehmani.com/sitemap.xml',
     host: 'https://arslanrehmani.com',

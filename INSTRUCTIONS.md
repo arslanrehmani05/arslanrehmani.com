@@ -67,7 +67,7 @@ Nothing goes into `lib/content.ts` unless it can be shown on a call or opened at
 - No mention of Vanthrope, ACCA, courses, certificates, age or location. See `CONTEXT.md`.
 - First person singular. Never "we".
 - Every external link must resolve. Check before adding one.
-- One call to action across the site: "Start a conversation", leading to `/contact`. There is no booking link, so do not promise a call length.
+- One call to action across the site: "Start a conversation", leading to `/contact`. The navigation and page CTAs stay that. Booking (Dec 2026) is a secondary path: a "Book a call" link on `/contact` and the `/book` pages only, never in the navigation, hero or case studies. Do not promise a call length in copy; the length is set per meeting type in the admin.
 
 ## Copy standards
 
@@ -100,6 +100,8 @@ The site is monochrome. The colour tokens in `app/globals.css` are the source of
 - No API keys in client components.
 - Lead and tool submissions go through API routes to Supabase.
 - `insertLead` does not ask for the inserted row back, because the anon role may insert but not read.
+- Booking: `/book` (meeting types), `/book/[slug]` (pick a time, shown in the visitor's own time zone), `/book/manage/[token]` (confirmation, reschedule, cancel; noindex, token is the only key). API: `/api/booking` (create or move), `/api/booking/slots`, `/api/booking/types`, `/api/booking/manage`, `/api/calendar/[token]` (private iCalendar feed that the iPhone subscribes to). Logic is in `lib/booking/` (`engine.ts` slots and time zones, `ics.ts`, `busy.ts` outside calendars, `service.ts`, `mail.ts` Resend, two stores). `npm test` covers the pure logic. The owner's time zone is never sent to the browser (no location on the site).
+- Booking stores: Supabase when `NEXT_PUBLIC_SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` are set; `BOOKING_STORE=memory` is for local development and tests only (resets on restart). With neither, `/book` says booking is not open and the API returns 503.
 - `/api/leads` returns a real failure when a lead cannot be saved, and the contact form shows an error with an email fallback. Never report success on failure.
 
 ## Supabase tables
@@ -108,6 +110,7 @@ The site is monochrome. The colour tokens in `app/globals.css` are the source of
 - `tool_submissions`: `id`, `tool`, `inputs jsonb`, `report text`, `email`, `created_at`
 - RLS: insert only for the anon role, no select. Service role key is server-side only.
 - Never hard delete. Soft delete with a `deleted_at` column.
+- Booking (`supabase/booking.sql`): `booking_settings`, `event_types`, `availability_rules`, `day_overrides`, `bookings`, `calendar_events`. RLS is on with **no anon policies**: guests never touch these tables. Only the signed-in owner (`is_booking_owner()`) can read or write them, from the admin in the ops app. The public site reaches them only through `/api/booking/*` using the service-role key. A database exclusion constraint makes a double booking impossible.
 
 ## Performance and accessibility
 
@@ -127,6 +130,12 @@ NEXT_PUBLIC_SUPABASE_URL=
 NEXT_PUBLIC_SUPABASE_ANON_KEY=
 SUPABASE_SERVICE_ROLE_KEY=
 ANTHROPIC_API_KEY=
+# Booking
+RESEND_API_KEY=
+BOOKING_FROM_EMAIL=        # a sender on a domain verified in Resend, e.g. "Arslan Rehmani <bookings@arslanrehmani.com>"
+BOOKING_OWNER_EMAIL=       # fallback for the new-booking alert; the admin setting wins
+NEXT_PUBLIC_SITE_URL=https://arslanrehmani.com
+BOOKING_STORE=             # memory = local development only
 ```
 
 ## Don't
