@@ -31,7 +31,7 @@ export async function GET(_req: NextRequest, { params }: { params: { token: stri
         start: Date.parse(b.start_at),
         end: Date.parse(b.end_at),
         summary: `${et?.title ?? 'Call'}: ${b.guest_name}`,
-        description: `${b.guest_name} <${b.guest_email}>\nGuest time zone: ${b.guest_tz}${b.notes ? `\nNotes: ${b.notes}` : ''}${b.answer ? `\n${et?.question ?? 'Answer'}: ${b.answer}` : ''}\nManage: ${manageUrl(b)}`,
+        description: `${b.guest_name} <${b.guest_email}>\nGuest time zone: ${b.guest_tz}${b.notes ? `\nNotes: ${b.notes}` : ''}${b.answer ? `\n${et?.question || 'Answer'}: ${b.answer}` : ''}\nManage: ${manageUrl(b)}`,
         location: et ? locationText(et) : undefined,
         modified: Date.parse(b.cancelled_at ?? b.created_at),
       });
