@@ -117,8 +117,9 @@ export async function book(store: BookingStore, input: BookInput, now = Date.now
     guest_name: name,
     guest_email: email,
     guest_tz: input.tz,
-    notes: clip(input.notes, 2000) || null,
-    answer: clip(input.answer, 2000) || null,
+    // The columns are NOT NULL with an empty-string default, so send '' rather than null.
+    notes: clip(input.notes, 2000),
+    answer: clip(input.answer, 2000),
     rescheduled_from: previous?.id ?? null,
   };
 
