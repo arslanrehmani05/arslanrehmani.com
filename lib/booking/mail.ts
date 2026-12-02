@@ -66,6 +66,9 @@ function invite(b: Booking, et: EventType, s: Settings, cancelled: boolean) {
   });
 }
 
+/** A plain text email to one person (used for "someone watched your video"). */
+export const sendPlainMail = (to: string, subject: string, text: string, f?: typeof fetch) => send({ to, subject, text }, f);
+
 export async function sendBookingMail(kind: 'confirmed' | 'cancelled' | 'rescheduled', b: Booking, et: EventType, s: Settings, opts: { previous?: Booking; by?: 'guest' | 'owner'; fetchImpl?: typeof fetch } = {}): Promise<boolean> {
   const start = Date.parse(b.start_at);
   const guestWhen = whenText(start, b.guest_tz);
