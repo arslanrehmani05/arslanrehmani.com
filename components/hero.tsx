@@ -7,7 +7,7 @@ export default function Hero() {
     <section className="pt-16 pb-20 md:pt-28 md:pb-28">
       <div className="max-w-6xl mx-auto px-6">
         <div className="max-w-3xl">
-          <span className="eyebrow mb-6">Operational systems and AI agents</span>
+          <span className="eyebrow mb-6">AI engineer for operations and finance</span>
 
           <h1 className="headline text-4xl sm:text-5xl md:text-6xl leading-[1.06]">
             I build systems that replace manual work.{' '}

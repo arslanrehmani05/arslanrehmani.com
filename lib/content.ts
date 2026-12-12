@@ -51,7 +51,6 @@ export const caseStudies: CaseStudy[] = [
       'Production tracking across all 27 looms.',
       'Yarn accounting, from intake through consumption.',
       'Financial reconciliation on the mill’s own ledgers.',
-      'A daily briefing, written by an AI agent, on what needs attention.',
       'Five modules and eleven management reports in one system.',
     ],
     results: [
@@ -98,7 +97,7 @@ export const products: Product[] = [
     sector: 'Manufacturing',
     problem: 'A factory floor run on registers and spreadsheets.',
     description:
-      'A manufacturing ERP covering production tracking, yarn accounting, financial reconciliation and a daily AI briefing.',
+      'A manufacturing ERP covering production tracking, yarn accounting, financial reconciliation and management reporting.',
     basis: 'Built on the system that runs a 27-loom mill.',
   },
   {

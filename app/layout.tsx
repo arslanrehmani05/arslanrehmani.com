@@ -10,9 +10,9 @@ const inter = Inter({
   variable: '--font-inter',
 });
 
-const siteTitle = 'Arslan Rehmani | Operational Systems and AI Agents';
+const siteTitle = 'Arslan Rehmani | AI Engineer for Operations and Finance';
 const siteDescription =
-  'I build custom software and AI agents that replace manual work for manufacturers, ecommerce brands and finance teams.';
+  'I am an AI engineer. I build custom software and AI agents that replace manual work for manufacturers, ecommerce brands and finance teams.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://arslanrehmani.com'),
@@ -53,7 +53,7 @@ const structuredData = {
   '@type': 'Person',
   name: 'Arslan Rehmani',
   url: 'https://arslanrehmani.com',
-  jobTitle: 'Operational Systems Builder',
+  jobTitle: 'AI Engineer',
   description: siteDescription,
   sameAs: [
     'https://github.com/arslanrehmani05',

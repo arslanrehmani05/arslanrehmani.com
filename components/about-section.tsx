@@ -19,7 +19,7 @@ export default function AboutSection() {
         </div>
 
         <div className="md:col-span-8">
-          <span className="eyebrow mb-4">About</span>
+          <span className="eyebrow mb-4">AI engineer</span>
           <h2 className="headline text-3xl sm:text-4xl">Arslan Rehmani</h2>
           <p className="text-base md:text-lg text-text-muted leading-relaxed mt-6 max-w-2xl">
             I learned operations and finance inside a manufacturing business before I wrote its

@@ -7,7 +7,7 @@ import FinalCta from '@/components/final-cta';
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Arslan Rehmani builds operational systems and AI agents that replace manual work in manufacturing, ecommerce and finance.',
+    'Arslan Rehmani is an AI engineer who builds operational systems and agents that replace manual work in manufacturing, ecommerce and finance.',
   alternates: { canonical: '/about' },
 };
 
@@ -36,7 +36,7 @@ export default function AboutPage() {
           </div>
 
           <div className="md:col-span-8 max-w-2xl">
-            <span className="eyebrow mb-4">About</span>
+            <span className="eyebrow mb-4">AI engineer</span>
             <h1 className="headline text-4xl sm:text-5xl">
               I build software because spreadsheets were never meant to run a business.
             </h1>
