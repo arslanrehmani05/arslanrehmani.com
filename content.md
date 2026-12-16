@@ -13,10 +13,10 @@ Work · Products · Services · Tools · About · button: **Start a conversation
 ### 1. Hero
 
 - Label: Operational systems and AI agents
-- Headline: **I build systems that replace manual work. Permanently.**
-- Sub: Custom software and AI agents for manufacturers, ecommerce brands and finance teams. The reporting, reconciliation and data entry your people do by hand, done by a system that runs every day.
+- Headline: **One clerk now does the work ten back-office roles used to.**
+- Sub: I built the system that runs a 27-loom textile mill: production, yarn stock and the books, live on real financial data for over a year. I build the same, with AI agents on the routine work, for manufacturers, ecommerce brands and finance teams.
 - Buttons: See the work (→ /work) · Start a conversation (→ /contact)
-- Four figures, all from TextileMode: 5 back-office roles replaced by one system · 40+ hours of manual work removed every week · 27 looms run from one system · 10+ months live on real financial data
+- Four figures, all from TextileMode: 10 back-office roles removed · 40+ hours of manual work removed every week · 27 looms run from one system · 10+ months live on real financial data
 - Note under the figures: Figures from one engagement: a textile manufacturer. Read the case study.
 
 ### 2. What I fix

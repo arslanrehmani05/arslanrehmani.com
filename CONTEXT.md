@@ -30,7 +30,7 @@ Finance and business competence is shown through the problems chosen (month-end 
 1. **TextileMode** — textile manufacturer. Always first.
    - 27 looms run from one system
    - 5 modules, 11 management reports
-   - 5 back-office roles replaced (the figure in the signed engagement; this is the number to use)
+   - 10 back-office roles removed (7 admin, finance and other computer-based roles, plus 3 clerks); one clerk now does the work they did (confirmed by Arslan, 16 Dec 2026; supersedes the earlier figure of 5)
    - 40+ hours of manual work removed every week
    - Live for 10+ months on real financial data
 2. **Belhide** — a client's multi-channel ecommerce brand. Always a client, never Arslan's own business.
