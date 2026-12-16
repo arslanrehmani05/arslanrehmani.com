@@ -13,8 +13,8 @@ Work · Products · Services · Tools · About · button: **Start a conversation
 ### 1. Hero
 
 - Label: Operational systems and AI agents
-- Headline: **One clerk now does the work ten back-office roles used to.**
-- Sub: I built the system that runs a 27-loom textile mill: production, yarn stock and the books, live on real financial data for over a year. I build the same, with AI agents on the routine work, for manufacturers, ecommerce brands and finance teams.
+- Headline: **One system took over the work of ten back-office roles.**
+- Sub: I built the system that has run a 27-loom textile mill's production, yarn stock and books on real financial data for over a year. I build the same, with AI agents on the routine work, for manufacturers, ecommerce brands and finance teams.
 - Buttons: See the work (→ /work) · Start a conversation (→ /contact)
 - Four figures, all from TextileMode: 10 back-office roles removed · 40+ hours of manual work removed every week · 27 looms run from one system · 10+ months live on real financial data
 - Note under the figures: Figures from one engagement: a textile manufacturer. Read the case study.

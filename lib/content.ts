@@ -39,7 +39,7 @@ export const caseStudies: CaseStudy[] = [
     sector: 'Textile manufacturing',
     title: 'One system running a 27-loom weaving mill',
     summary:
-      'Production, yarn stock and the books were spread across paper registers and spreadsheets. One system now runs all three, and ten back-office roles (seven admin, finance and other computer-based roles, plus three clerks) are no longer needed to keep them in step. One clerk now does the work they did.',
+      'Production, yarn stock and the books were spread across paper registers and spreadsheets. One system now runs all three, and ten back-office roles (seven admin, finance and other computer-based roles, plus three clerks) are no longer needed to keep them in step.',
     situation:
       'The brief was to fix the spreadsheets. The spreadsheets were not the problem: the same figures were being typed several times by different people, and nobody trusted a number until someone had checked it by hand. I built software for one department first, then extended it across the mill once it was in daily use.',
     problems: [

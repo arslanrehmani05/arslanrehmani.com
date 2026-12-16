@@ -10,13 +10,13 @@ export default function Hero() {
           <span className="eyebrow mb-6">AI engineer for operations and finance</span>
 
           <h1 className="headline text-4xl sm:text-5xl md:text-6xl leading-[1.06]">
-            One clerk now does the work{' '}
-            <span className="text-text-muted">ten back-office roles used to.</span>
+            One system took over the work{' '}
+            <span className="text-text-muted">of ten back-office roles.</span>
           </h1>
 
           <p className="text-base sm:text-lg text-text-muted leading-relaxed max-w-2xl mt-6">
-            I built the system that runs a 27-loom textile mill: production, yarn stock and the
-            books, live on real financial data for over a year. I build the same, with AI agents on
+            I built the system that has run a 27-loom textile mill&rsquo;s production, yarn stock and
+            books on real financial data for over a year. I build the same, with AI agents on
             the routine work, for manufacturers, ecommerce brands and finance teams.
           </p>
 
